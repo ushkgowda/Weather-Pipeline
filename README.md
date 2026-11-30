@@ -76,7 +76,7 @@ See `docs/sample_session.txt` for a full session and `docs/sample_report.md` for
   Chennai      30.5      26.8      40.5          70.0       3.3        56
    Mumbai      29.4      26.5      40.3          75.0       3.1        56
 ```
-![chart](screenshots/temperature_trend.png)
+##chart (screenshots/temperature_trend.png)
 
 ## Troubleshooting
 | Problem | Fix |

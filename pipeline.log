@@ -1,0 +1,9 @@
+2026-11-27 21:06:13,058 | INFO    | src.etl | Run 1 started (5 cities, source=demo)
+2026-11-27 21:06:13,060 | INFO    | src.etl | Extracted Bengaluru
+2026-11-27 21:06:13,061 | INFO    | src.etl | Extracted Mumbai
+2026-11-27 21:06:13,061 | INFO    | src.etl | Extracted Delhi
+2026-11-27 21:06:13,061 | INFO    | src.etl | Extracted Chennai
+2026-11-27 21:06:13,061 | INFO    | src.etl | Extracted Kolkata
+2026-11-27 21:06:13,073 | INFO    | src.etl | Run 1 finished: SUCCESS (loaded=5 rejected=0 dupes=0 alerts=1)
+2026-11-27 21:25:20,947 | INFO    | matplotlib.font_manager | generated new fontManager
+2026-11-27 21:25:21,626 | INFO    | src.reports | Report written to C:\Users\USHA K\Downloads\weather_data_pipeline\weather_pipeline\reports\weather_report_20261127_2125.md
